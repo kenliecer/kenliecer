@@ -1,11 +1,8 @@
 ### Kenneth Guerra
 
 Cybersecurity Engineer | Cybersecurity Content Creator
-
 📌 Chiriquí, Panamá
-
 🌐 [Security Porfolio](https://sec.kenliecer.com)
-
 ✉️ [hey@kenliecer.com](mailto:hey:kenliecer)
 
 ## About Me
